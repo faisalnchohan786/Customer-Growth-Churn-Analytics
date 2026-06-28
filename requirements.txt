@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+lifelines
+scipy
+jupyter
+notebook
+scikit-learn
+xgboost
+shap
